@@ -13,11 +13,6 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 // ----------------------------
 // Configurar ASP.NET Core Identity
 // ----------------------------
-builder.Services.AddDefaultIdentity<IdentityUser>(options =>
-{
-    options.SignIn.RequireConfirmedAccount = false; // Cambia a true si quieres correo confirmado
-})
-.AddEntityFrameworkStores<ApplicationDbContext>();
 
 // ----------------------------
 // Agregar Razor Pages

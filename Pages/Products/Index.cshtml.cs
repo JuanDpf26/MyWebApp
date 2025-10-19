@@ -10,7 +10,7 @@ using MyWebApp.Models;
 
 namespace MyWebApp.Pages_Products // <-- namespace corregido
 {
-    [Authorize] // <-- Protege toda la página
+     // <-- Protege toda la página
     public class IndexModel : PageModel
     {
         private readonly ApplicationDbContext _context;
